@@ -1,0 +1,82 @@
+:root{
+    --text-color-primary : #f9fafb;
+    --background-color : #111827;
+}
+
+body{
+    background-color: var(--background-color);
+}
+
+.main {
+  padding: 2rem 0;
+  width: 40vw;
+  margin-left: 50vw;
+  transform: translateX(-50%);
+}
+
+.heading-1 {
+  color: var(--text-color-primary);
+  margin-left: 8vw;
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  border-radius: 4px;
+  font-size: 1.25rem;
+  padding: 0.5rem;
+  border: none;
+  width: 25vw;
+  margin-bottom: 0.5rem;
+}
+
+.input:focus{
+    outline : none;
+}
+
+
+
+.btn-primary {
+  font-size: 1.25rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 4px;
+  cursor : pointer;
+  background-color : red;
+  color : var(--text-color-primary);
+}
+
+.button:hover{
+    filter : brightness(0.8);
+}
+
+.todo {
+  color: var(--text-color-primary);
+  font-size: 1.5rem;
+}
+
+.todos-container {
+  height: 70vh;
+  overflow-y: auto;
+}
+
+.checked-todo {
+  text-decoration: line-through;
+  color: var(--text-color-primary);
+}
+
+.relative{
+  position : relative;
+}
+  
+.del-btn {
+  background-color: transparent;
+  border : none;
+  cursor: pointer;
+  position :absolute;
+  right : 9vw;
+  color: var(--text-color-primary);
+}
+.custom-checkbox{
+  accent-color: red;
+  width : 15px;
+  height : 15px;
+}
